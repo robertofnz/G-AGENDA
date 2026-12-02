@@ -233,7 +233,7 @@ function migrarV2(){var vis=CFG.sv.visita||{p:80},gs=CFG.sv.gas||{p:0},ativa={e_
   if(ativa[k]){c.on=1;c.p=ativa[k].p||0;c.ac=ativa[k].ac?1:(c.p?0:1)}else c.on=0;CFG.sv[k]=c}}
 function noAparelho(k,cat){var c=CFG.sv[k];if(!c||!cat||!CATS[cat])return false;return c.cat?c.cat===cat:CATS[cat].s.indexOf(k)>-1}
 function svcLista(s){return String(s||"").split(" + ").map(function(x){return x.replace(/\s*\(\d+x\)$/,"").trim()}).filter(Boolean)}
-var SUPORTE_WA="55SEUNUMERO"; /* <-- coloque aqui o WhatsApp do suporte: 55 + DDD + número, só dígitos */
+var SUPORTE_WA="5567992113908";
 function supLink(){return "https://wa.me/"+SUPORTE_WA+"?text="+encodeURIComponent("Olá! Sou técnico do G-agenda"+(S.pf&&S.pf.nome?" ("+S.pf.nome.trim()+")":"")+" e preciso de ajuda.")}
 function rvl(d){for(var i=0;i<RVO.length;i++)if(RVO[i][0]===d)return RVO[i][1];return d+" dias"}
 function nrm(s){return String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase().trim()}
